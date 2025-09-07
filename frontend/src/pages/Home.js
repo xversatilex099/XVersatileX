@@ -70,6 +70,15 @@ const Home = () => {
           <div className="absolute inset-0 bg-black/40" />
         </div>
         
+        {/* Hero Image Overlay */}
+        <div className="absolute inset-0 flex items-center justify-center opacity-20">
+          <img 
+            src={heroSlides[currentSlide].image} 
+            alt="XVersatileX Brand" 
+            className="max-w-md max-h-md object-contain filter brightness-150 contrast-125"
+          />
+        </div>
+        
         <div className="relative z-10 h-full flex items-center justify-center text-center px-4">
           <div className="max-w-4xl">
             <h1 className="text-6xl md:text-8xl font-bold mb-6 leading-tight">
