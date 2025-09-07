@@ -15,13 +15,13 @@ const Footer = () => {
               Discover stylish streetwear and quality essentials. We're dedicated to offering the best in fashion with bold designs that make a statement.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="p-3 bg-gradient-to-r from-red-500 to-purple-500 rounded-full text-white hover:shadow-lg hover:shadow-red-500/25 transition-all duration-300 transform hover:scale-110">
+              <a href="#" className="p-3 bg-gradient-to-r from-red-500 to-red-600 rounded-full text-white hover:shadow-lg hover:shadow-red-500/25 transition-all duration-300 transform hover:scale-110">
                 <Instagram size={20} />
               </a>
-              <a href="#" className="p-3 bg-gradient-to-r from-purple-500 to-red-500 rounded-full text-white hover:shadow-lg hover:shadow-purple-500/25 transition-all duration-300 transform hover:scale-110">
+              <a href="#" className="p-3 bg-gradient-to-r from-red-600 to-red-500 rounded-full text-white hover:shadow-lg hover:shadow-red-500/25 transition-all duration-300 transform hover:scale-110">
                 <Twitter size={20} />
               </a>
-              <a href="#" className="p-3 bg-gradient-to-r from-red-500 to-purple-500 rounded-full text-white hover:shadow-lg hover:shadow-red-500/25 transition-all duration-300 transform hover:scale-110">
+              <a href="#" className="p-3 bg-gradient-to-r from-red-500 to-red-600 rounded-full text-white hover:shadow-lg hover:shadow-red-500/25 transition-all duration-300 transform hover:scale-110">
                 <Facebook size={20} />
               </a>
             </div>
