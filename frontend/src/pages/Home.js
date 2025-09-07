@@ -70,7 +70,7 @@ const Home = () => {
         <div className="relative z-10 h-full flex items-center justify-center text-center px-4">
           <div className="max-w-4xl">
             <h1 className="text-6xl md:text-8xl font-bold mb-6 leading-tight">
-              <span className="bg-gradient-to-r from-white via-red-500 to-purple-500 bg-clip-text text-transparent animate-pulse">
+              <span className="bg-gradient-to-r from-white via-red-400 to-red-300 bg-clip-text text-transparent animate-pulse">
                 {heroSlides[currentSlide].title.split(' ').map((word, index) => (
                   <span key={index} className="inline-block mr-4 transform hover:scale-110 transition-transform duration-300">
                     {word}
