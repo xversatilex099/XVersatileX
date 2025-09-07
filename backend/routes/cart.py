@@ -6,12 +6,12 @@ import logging
 logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/cart", tags=["cart"])
-cart_service = CartService()
 
 @router.get("/{session_id}")
 async def get_cart(session_id: str):
     """Get cart by session ID"""
     try:
+        cart_service = CartService()
         cart = await cart_service.get_cart(session_id)
         return cart
     except Exception as e:
@@ -22,6 +22,7 @@ async def get_cart(session_id: str):
 async def add_to_cart(cart_item: CartItemAdd):
     """Add item to cart"""
     try:
+        cart_service = CartService()
         cart = await cart_service.add_to_cart(cart_item)
         return cart
     except ValueError as e:
@@ -34,6 +35,7 @@ async def add_to_cart(cart_item: CartItemAdd):
 async def update_cart_item(session_id: str, product_id: str, size: str, update_data: CartItemUpdate):
     """Update cart item quantity"""
     try:
+        cart_service = CartService()
         cart = await cart_service.update_cart_item(session_id, product_id, size, update_data)
         return cart
     except Exception as e:
@@ -44,6 +46,7 @@ async def update_cart_item(session_id: str, product_id: str, size: str, update_d
 async def remove_from_cart(session_id: str, product_id: str, size: str):
     """Remove item from cart"""
     try:
+        cart_service = CartService()
         cart = await cart_service.remove_from_cart(session_id, product_id, size)
         return cart
     except Exception as e:
@@ -54,6 +57,7 @@ async def remove_from_cart(session_id: str, product_id: str, size: str):
 async def clear_cart(session_id: str):
     """Clear all items from cart"""
     try:
+        cart_service = CartService()
         cart = await cart_service.clear_cart(session_id)
         return cart
     except Exception as e:
