@@ -12,19 +12,22 @@ const Home = () => {
       title: "UNLEASH YOUR STREET STYLE",
       subtitle: "Bold. Versatile. Unforgettable.",
       cta: "Shop Collection",
-      bgGradient: "from-red-500 via-red-600 to-black"
+      bgGradient: "from-red-500 via-red-600 to-black",
+      image: "https://customer-assets.emergentagent.com/job_fashion-pulse-6/artifacts/7amcu6dh_dentontyler_change_the_color_scheme_of_this_X_6505c2e0-8f56-40d2-a006-985daa16ec0f.png"
     },
     {
       title: "PREMIUM STREETWEAR",
       subtitle: "Quality meets attitude in every piece.",
       cta: "Explore Now",
-      bgGradient: "from-red-600 via-black to-red-500"
+      bgGradient: "from-red-600 via-black to-red-500",
+      image: "https://customer-assets.emergentagent.com/job_fashion-pulse-6/artifacts/axrlkjbd_dentontyler_create_me_a_beautiful_animated_woman_This_woman_is__58917333-439d-4f5b-8718-58dd3e81194b.png"
     },
     {
       title: "DEFINE YOUR VERSATILITY",
       subtitle: "Where fashion meets rebellion.",
       cta: "Discover More",
-      bgGradient: "from-black via-red-500 to-red-700"
+      bgGradient: "from-black via-red-500 to-red-700",
+      image: "https://customer-assets.emergentagent.com/job_fashion-pulse-6/artifacts/u8jcx8v0_ED7AADE8-A33A-4588-A8B8-222F6B4FF8C4.png"
     }
   ];
 
