@@ -192,7 +192,7 @@ const Shop = () => {
                         {product.description}
                       </p>
                       <div className="flex justify-between items-center">
-                        <span className="text-xl font-bold bg-gradient-to-r from-red-500 to-purple-500 bg-clip-text text-transparent">
+                        <span className="text-xl font-bold bg-gradient-to-r from-red-500 to-red-600 bg-clip-text text-transparent">
                           €{product.price}
                         </span>
                         <span className={`px-2 py-1 rounded-full text-xs ${product.inStock ? 'bg-green-500/20 text-green-400' : 'bg-red-500/20 text-red-400'}`}>
