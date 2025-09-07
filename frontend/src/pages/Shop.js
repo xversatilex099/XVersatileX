@@ -225,7 +225,7 @@ const Shop = () => {
                           {product.name}
                         </h3>
                         <p className="text-gray-400 mb-2">{product.description}</p>
-                        <span className="text-xl font-bold bg-gradient-to-r from-red-500 to-purple-500 bg-clip-text text-transparent">
+                        <span className="text-xl font-bold bg-gradient-to-r from-red-500 to-red-600 bg-clip-text text-transparent">
                           €{product.price}
                         </span>
                       </div>
