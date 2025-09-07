@@ -197,7 +197,7 @@ const Home = () => {
           <div className="text-center mt-12">
             <button
               onClick={() => navigate('/shop')}
-              className="bg-gradient-to-r from-purple-500 to-red-500 hover:from-red-500 hover:to-purple-500 text-white px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-xl hover:shadow-purple-500/25"
+              className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-500 hover:to-red-600 text-white px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-xl hover:shadow-red-500/25"
             >
               View All Products
               <ArrowRight className="inline-block ml-2 w-5 h-5" />
