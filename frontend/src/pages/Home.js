@@ -12,19 +12,19 @@ const Home = () => {
       title: "UNLEASH YOUR STREET STYLE",
       subtitle: "Bold. Versatile. Unforgettable.",
       cta: "Shop Collection",
-      bgGradient: "from-red-500 via-purple-600 to-black"
+      bgGradient: "from-red-500 via-red-600 to-black"
     },
     {
       title: "PREMIUM STREETWEAR",
       subtitle: "Quality meets attitude in every piece.",
       cta: "Explore Now",
-      bgGradient: "from-purple-500 via-red-600 to-black"
+      bgGradient: "from-red-600 via-black to-red-500"
     },
     {
       title: "DEFINE YOUR VERSATILITY",
       subtitle: "Where fashion meets rebellion.",
       cta: "Discover More",
-      bgGradient: "from-black via-red-500 to-purple-600"
+      bgGradient: "from-black via-red-500 to-red-700"
     }
   ];
 
