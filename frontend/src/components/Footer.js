@@ -91,7 +91,7 @@ const Footer = () => {
               <a href="#" className="text-gray-500 hover:text-red-500 text-sm transition-colors duration-300">
                 Privacy Policy
               </a>
-              <a href="#" className="text-gray-500 hover:text-purple-500 text-sm transition-colors duration-300">
+              <a href="#" className="text-gray-500 hover:text-red-600 text-sm transition-colors duration-300">
                 Terms of Service
               </a>
             </div>
