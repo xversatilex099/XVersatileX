@@ -249,7 +249,7 @@ const Shop = () => {
                     setSelectedCategory('all');
                     setPriceRange([0, 100]);
                   }}
-                  className="mt-4 bg-gradient-to-r from-red-500 to-purple-500 text-white px-6 py-2 rounded-full font-semibold"
+                  className="mt-4 bg-gradient-to-r from-red-500 to-red-600 text-white px-6 py-2 rounded-full font-semibold"
                 >
                   Reset Filters
                 </button>
