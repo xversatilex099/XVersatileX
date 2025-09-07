@@ -179,7 +179,7 @@ const Home = () => {
                     {product.description}
                   </p>
                   <div className="flex justify-between items-center">
-                    <span className="text-xl font-bold bg-gradient-to-r from-red-500 to-purple-500 bg-clip-text text-transparent">
+                    <span className="text-xl font-bold bg-gradient-to-r from-red-500 to-red-600 bg-clip-text text-transparent">
                       €{product.price}
                     </span>
                     <button
