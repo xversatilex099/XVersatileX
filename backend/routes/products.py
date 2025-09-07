@@ -7,7 +7,6 @@ import logging
 logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/products", tags=["products"])
-product_service = ProductService()
 
 @router.get("/", response_model=List[dict])
 async def get_products(
@@ -18,6 +17,7 @@ async def get_products(
 ):
     """Get all products with optional filtering"""
     try:
+        product_service = ProductService()
         products = await product_service.get_all_products(
             category=category,
             featured=featured,
@@ -33,6 +33,7 @@ async def get_products(
 async def get_categories():
     """Get all product categories with counts"""
     try:
+        product_service = ProductService()
         categories = await product_service.get_categories()
         return categories
     except Exception as e:
@@ -43,6 +44,7 @@ async def get_categories():
 async def get_product(product_id: str):
     """Get a single product by ID"""
     try:
+        product_service = ProductService()
         product = await product_service.get_product_by_id(product_id)
         if not product:
             raise HTTPException(status_code=404, detail="Product not found")
@@ -57,6 +59,7 @@ async def get_product(product_id: str):
 async def create_product(product: ProductCreate):
     """Create a new product"""
     try:
+        product_service = ProductService()
         created_product = await product_service.create_product(product)
         return created_product
     except Exception as e:
@@ -67,6 +70,7 @@ async def create_product(product: ProductCreate):
 async def update_product(product_id: str, product_update: ProductUpdate):
     """Update a product"""
     try:
+        product_service = ProductService()
         updated_product = await product_service.update_product(product_id, product_update)
         if not updated_product:
             raise HTTPException(status_code=404, detail="Product not found")
