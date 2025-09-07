@@ -2,6 +2,7 @@ from typing import List, Optional, Dict, Any
 from models.product import Product, ProductCreate, ProductUpdate
 from database import get_database, PRODUCTS_COLLECTION
 from bson import ObjectId
+from datetime import datetime
 import logging
 
 logger = logging.getLogger(__name__)
