@@ -174,7 +174,7 @@ const Shop = () => {
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                         <button
                           onClick={() => addToCart(product)}
-                          className="absolute bottom-4 left-4 right-4 bg-gradient-to-r from-red-500 to-purple-500 text-white py-2 rounded-full font-semibold transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300"
+                          className="absolute bottom-4 left-4 right-4 bg-gradient-to-r from-red-500 to-red-600 text-white py-2 rounded-full font-semibold transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300"
                         >
                           Add to Cart
                         </button>
