@@ -43,7 +43,7 @@ const Header = () => {
             className="flex items-center cursor-pointer group"
             onClick={() => navigate('/')}
           >
-            <div className="text-2xl font-bold bg-gradient-to-r from-red-500 via-purple-500 to-red-500 bg-clip-text text-transparent hover:from-purple-500 hover-to-red-500 transition-all duration-300">
+            <div className="text-2xl font-bold bg-gradient-to-r from-red-500 via-red-400 to-red-600 bg-clip-text text-transparent hover:from-red-600 hover:to-red-400 transition-all duration-300">
               XVersatileX
             </div>
           </div>
