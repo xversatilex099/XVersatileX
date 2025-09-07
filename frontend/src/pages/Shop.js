@@ -78,7 +78,7 @@ const Shop = () => {
                       onClick={() => setSelectedCategory(category.id)}
                       className={`block w-full text-left px-4 py-2 rounded-lg transition-all duration-300 ${
                         selectedCategory === category.id
-                          ? 'bg-gradient-to-r from-red-500 to-purple-500 text-white'
+                          ? 'bg-gradient-to-r from-red-500 to-red-600 text-white'
                           : 'text-gray-400 hover:text-white hover:bg-white/10'
                       }`}
                     >
